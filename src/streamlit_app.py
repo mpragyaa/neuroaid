@@ -68,57 +68,102 @@ html, body, [class*="css"] {
     66%  { transform: translate(-20px, 20px) scale(0.95); }
     100% { transform: translate(10px, -30px) scale(1.02); }
 }
-section[data-testid="stSidebar"] {
-    background: #534AB7 !important;
-    min-width: 240px !important;
+/* SIDEBAR */
+
+[data-testid="stSidebar"]{
+    background:#534AB7 !important;
 }
 
-.st-emotion-cache-1kqw7co {
-    transform: translateX(0px) !important;
-    min-width: 240px !important;
-    max-width: 240px !important;
+[data-testid="stSidebar"] > div{
+    background:#534AB7 !important;
 }
 
-.st-emotion-cache-xuk44d {
-    background: #534AB7 !important;
-    background-color: #534AB7 !important;
+[data-testid="stSidebarContent"]{
+    background:#534AB7 !important;
 }
 
-section[data-testid="stSidebar"] * {
-    color: white !important;
+[data-testid="stSidebar"] *{
+    color:white !important;
 }
 
-section[data-testid="stSidebar"] .stButton > button {
-    background: rgba(255,255,255,0.08) !important;
-    border: 0.5px solid rgba(255,255,255,0.15) !important;
-    color: white !important;
-    border-radius: 10px !important;
-    width: 100% !important;
-    text-align: left !important;
-    padding: 10px 14px !important;
-    font-size: 13px !important;
-    margin-bottom: 6px !important;
+/* Sidebar buttons */
+/* ===========================
+   SIDEBAR (Streamlit 1.58)
+   =========================== */
+
+/* Entire sidebar */
+section[data-testid="stSidebar"]{
+    background:#534AB7 !important;
 }
 
-section[data-testid="stSidebar"] .stButton > button:hover {
-    background: rgba(255,255,255,0.22) !important;
+section[data-testid="stSidebar"] > div{
+    background:#534AB7 !important;
 }
 
-.role-badge {
-    background: rgba(255,255,255,0.12);
-    border-radius: 10px;
-    padding: 10px 14px;
-    font-size: 12px;
-    margin-bottom: 16px;
-    border: 0.5px solid rgba(255,255,255,0.2);
+div[data-testid="stSidebarContent"]{
+    background:#534AB7 !important;
 }
 
-.nav-label {
-    font-size: 10px;
-    opacity: 0.5;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    margin: 14px 0 6px 0;
+/* Force every nested container */
+section[data-testid="stSidebar"] *{
+    color:white !important;
+}
+
+/* Remove default transparent layers */
+section[data-testid="stSidebar"] .block-container{
+    background:transparent !important;
+}
+
+/* ===========================
+   SIDEBAR BUTTONS
+   =========================== */
+
+section[data-testid="stSidebar"] .stButton > button{
+    width:100% !important;
+    background:rgba(255,255,255,0.08) !important;
+    color:#ffffff !important;
+    border:1px solid rgba(255,255,255,0.15) !important;
+    border-radius:12px !important;
+    padding:10px 14px !important;
+    text-align:left !important;
+    box-shadow:none !important;
+}
+
+section[data-testid="stSidebar"] .stButton > button:hover{
+    background:rgba(255,255,255,0.18) !important;
+    border-color:rgba(255,255,255,0.25) !important;
+    color:white !important;
+}
+
+section[data-testid="stSidebar"] .stButton > button *{
+    color:white !important;
+}
+
+/* ===========================
+   ROLE BADGE
+   =========================== */
+
+.role-badge{
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:10px;
+    padding:10px 14px;
+    font-size:12px;
+    color:white !important;
+    margin-bottom:16px;
+}
+
+/* ===========================
+   NAV LABELS
+   =========================== */
+
+.nav-label{
+    font-size:10px;
+    opacity:.55;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    margin:14px 0 6px;
+    color:white !important;
 }
 
 .landing-wrap {
